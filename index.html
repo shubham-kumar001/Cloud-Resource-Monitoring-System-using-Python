@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cloud Resource Monitor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</head>
+
+<body>
+
+<header class="header">
+    <h1>Cloud Resource Monitoring Dashboard</h1>
+    <p>Real-time infrastructure metrics</p>
+</header>
+
+<section class="info">
+    <p><strong>Host:</strong> <span id="hostname">Loading...</span></p>
+    <p><strong>OS:</strong> <span id="os">Loading...</span></p>
+</section>
+
+<section class="system-info">
+    <img 
+        src="https://www.simplyshopping.in/cdn/shop/files/BEIN-1_2048x2048.jpg?v=1727262676"
+        alt="Laptop Image"
+        class="laptop-img"
+    >
+
+    <div class="details">
+        <p><strong>System Name:</strong> <span id="hostname">LENEVO LOQ </span></p>
+        <p><strong>Operating System:</strong> <span id="os">Windows 11</span></p>
+        <p><strong>Processor:</strong> <span id="processor">Ryzen 7</span></p>
+    </div>
+</section>
+
+
+
+<main class="container">
+
+    <div class="meter-card">
+        <h2>CPU Usage</h2>
+        <div class="meter">
+            <div class="circle cpu"></div>
+            <span id="cpu">0%</span>
+        </div>
+    </div>
+
+
+    <div class="meter-card">
+        <h2>RAM Usage</h2>
+        <div class="meter">
+            <div class="circle ram"></div>
+            <span id="ram">0%</span>
+        </div>
+    </div>
+
+    <div class="meter-card">
+        <h2>Disk Usage</h2>
+        <div class="meter">
+            <div class="circle disk"></div>
+            <span id="disk">0%</span>
+        </div>
+    </div>
+
+</main>
+
+<footer class="footer">
+    <p>© 2025 | Shubham Kumar Bal</p>
+</footer>
+
+</body>
+</html>
